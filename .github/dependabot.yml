@@ -1,0 +1,12 @@
+# Weekly update PRs for GitHub Actions, so actions pinned to a commit SHA
+# (e.g. aquasecurity/trivy-action) still get bumped. One grouped PR a week.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
